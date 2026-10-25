@@ -1,4 +1,4 @@
-# TimeShot
+# <img src="src/timeshot/resources/timeshot.svg" alt="" width="48" align="top"> TimeShot
 
 **TimeShot** records several cameras at once and sends a [LabStreamingLayer](https://labstreaminglayer.org) (LSL) marker for every recorded frame. Recorded with LabRecorder, every video frame then sits on the same clock as your EEG, eye tracking or other streams. [MovieMerger](https://github.com/markspan/MovieMerger) reads both.
 
